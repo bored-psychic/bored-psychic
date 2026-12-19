@@ -6,6 +6,6 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/light/projects.svg"><img src="./assets/projects.svg" width="100%" alt="Projects shown one at a time: Scam Shield, CrashGuard, Kisan OS and RNSMUN 2026."></picture>
 
-<p align="center"><a href="https://github.com/bored-psychic/scam-shield">Scam Shield</a> · <a href="https://github.com/bored-psychic/crash-guard">CrashGuard</a> · <a href="https://github.com/bored-psychic/smart-crop-advisor">Kisan OS</a> · <a href="https://rnsmun-boredpsychic.netlify.app">RNSMUN 2026</a></p>
+<p align="center"><a href="https://github.com/bored-psychic/scam-shield">Scam Shield</a> · <a href="https://github.com/bored-psychic/crash-guard">CrashGuard</a> · <a href="https://github.com/bored-psychic/smart-crop-advisor">Kisan OS</a> · <a href="https://rnsmun-boredpsychic.netlify.app">RNSMUN 2026</a> · <a href="https://github.com/bored-psychic/transformers-specdecode">Speculative Decoding</a></p>
 
 Also: [ExpenseIQ](https://github.com/bored-psychic/expense-app-hackathon), a personal finance app built at a hackathon with team Kaizer.
